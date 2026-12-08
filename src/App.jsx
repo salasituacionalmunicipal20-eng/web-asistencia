@@ -184,23 +184,27 @@ function App() {
             <p style={{ fontSize: '12px', color: '#7c1d2e', margin: 0, fontWeight: 700, letterSpacing: '0.5px' }}>SALA SITUACIONAL · CONTROL DE ACCESO</p>
           </div>
 
-          <form onSubmit={manejarLoginDirecto} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
+          <form className="acceso-asistencia" onSubmit={manejarLoginDirecto} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
             <div>
-              <label style={{ display: 'block', fontSize: '12px', fontWeight: 'bold', color: '#475569', marginBottom: '6px', textTransform: 'uppercase' }}>Correo Electrónico</label>
+              <label htmlFor="correo-acceso" style={{ display: 'block', fontSize: '12px', fontWeight: 'bold', color: '#475569', marginBottom: '6px', textTransform: 'uppercase' }}>Correo Electrónico</label>
               <input
+                id="correo-acceso"
+                name="email"
                 type="email"
                 placeholder="usuario@charallave.gob.ve"
                 value={correoInput}
                 onChange={(e) => setCorreoInput(e.target.value)}
                 required
-                autoComplete="email"
+                autoComplete="username"
                 style={{ width: '100%', padding: '12px', boxSizing: 'border-box', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '15px', color: '#0f172a', backgroundColor: '#ffffff' }}
               />
             </div>
 
             <div>
-              <label style={{ display: 'block', fontSize: '12px', fontWeight: 'bold', color: '#475569', marginBottom: '6px', textTransform: 'uppercase' }}>Contraseña de Seguridad</label>
+              <label htmlFor="clave-acceso" style={{ display: 'block', fontSize: '12px', fontWeight: 'bold', color: '#475569', marginBottom: '6px', textTransform: 'uppercase' }}>Contraseña de Seguridad</label>
               <input
+                id="clave-acceso"
+                name="password"
                 type="password"
                 placeholder="••••••••"
                 value={passwordInput}

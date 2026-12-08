@@ -109,6 +109,14 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.acceso-asistencia {
+  color-scheme: light;
+}
+
+.acceso-asistencia input:autofill {
+  -webkit-text-fill-color: #0f172a;
+}
+
 .control-menu-asistencia:focus-visible {
   outline: 2px solid #ffdf95;
   outline-offset: 2px;
