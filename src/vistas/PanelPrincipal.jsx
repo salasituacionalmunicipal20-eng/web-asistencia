@@ -131,8 +131,8 @@ export default function PanelPrincipal() {
   const KpiCard = ({ icono: Icono, titulo, valor, color, sub }) => (
     <div style={{
       flex: 1, minWidth: isMobile ? '100%' : 180,
-      backgroundColor: 'white', padding: '20px', borderRadius: '14px',
-      boxShadow: '0 4px 15px rgba(0,0,0,0.05)',
+      backgroundColor: 'white', padding: '20px', borderRadius: '16px',
+      boxShadow: '0 4px 18px rgba(77,46,29,0.08)',
       border: '1px solid #f1f5f9',
       display: 'flex', alignItems: 'center', gap: '15px'
     }}>
@@ -151,7 +151,7 @@ export default function PanelPrincipal() {
     <div style={{ maxWidth: '1200px', margin: '0 auto', padding: isMobile ? '5px' : '0' }}>
 
       {/* HEADER */}
-      <div style={{ marginBottom: '24px', background: 'linear-gradient(135deg, #0284c7 0%, #0369a1 100%)', padding: '25px', borderRadius: '16px', color: 'white', boxShadow: '0 10px 20px -5px rgba(2, 132, 199, 0.4)', display: 'flex', flexDirection: isMobile ? 'column' : 'row', justifyContent: 'space-between', alignItems: isMobile ? 'flex-start' : 'center', gap: '15px' }}>
+      <div style={{ marginBottom: '24px', background: 'linear-gradient(135deg, #a8401b 0%, #743119 100%)', padding: '25px', borderRadius: '18px', color: 'white', boxShadow: '0 10px 24px -8px rgba(116, 49, 25, 0.34)', display: 'flex', flexDirection: isMobile ? 'column' : 'row', justifyContent: 'space-between', alignItems: isMobile ? 'flex-start' : 'center', gap: '15px' }}>
         <div>
           <h1 style={{ margin: '0 0 5px 0', fontSize: isMobile ? '22px' : '28px', fontWeight: '800', display: 'flex', alignItems: 'center', gap: '10px' }}>
             <Activity size={32} /> Panel Ejecutivo en Vivo
@@ -165,7 +165,7 @@ export default function PanelPrincipal() {
           <button onClick={cargarTodo} disabled={cargando} style={{ flex: isMobile ? 1 : 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 16px', backgroundColor: 'rgba(255,255,255,0.2)', color: 'white', border: '1px solid rgba(255,255,255,0.3)', borderRadius: '10px', cursor: cargando ? 'wait' : 'pointer', opacity: cargando ? 0.6 : 1, fontWeight: 'bold' }}>
             <RefreshCw size={16} /> {cargando ? 'Actualizando...' : 'Actualizar'}
           </button>
-          <button onClick={generarPDF} style={{ flex: isMobile ? 1 : 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 16px', backgroundColor: 'white', color: '#0369a1', border: 'none', borderRadius: '10px', cursor: 'pointer', fontWeight: '900', boxShadow: '0 4px 6px rgba(0,0,0,0.1)' }}>
+          <button onClick={generarPDF} style={{ flex: isMobile ? 1 : 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 16px', backgroundColor: 'white', color: '#813114', border: 'none', borderRadius: '10px', cursor: 'pointer', fontWeight: '900', boxShadow: '0 4px 6px rgba(0,0,0,0.1)' }}>
             <Download size={18} /> Exportar PDF
           </button>
         </div>

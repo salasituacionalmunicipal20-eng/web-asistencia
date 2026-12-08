@@ -343,9 +343,9 @@ function App() {
                 onClick={() => { setVistaActual(item.id); setMenuAbiertoMobile(false); }}
                 style={{
                   display: 'flex', alignItems: 'center', gap: '10px', padding: '12px',
-                  backgroundColor: activo ? '#0284c7' : 'transparent',
+                  backgroundColor: activo ? '#a8401b' : 'transparent',
                   color: activo ? 'white' : '#cbd5e1',
-                  borderRadius: '8px',
+                  borderRadius: '999px',
                   marginBottom: idx === itemsMenu.length - 1 ? 0 : '10px',
                   cursor: 'pointer',
                 }}
