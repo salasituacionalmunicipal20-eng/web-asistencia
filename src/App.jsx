@@ -301,22 +301,30 @@ function App() {
             <img src="logos/cristobal-rojas.png" alt="" style={{ height: 30, objectFit: 'contain' }} />
             <img src="logos/psuv.png" alt="" style={{ height: 24, objectFit: 'contain' }} />
           </div>
-          <button onClick={() => setMenuAbiertoMobile(!menuAbiertoMobile)} style={{ backgroundColor: 'transparent', border: 'none', color: 'white', cursor: 'pointer', display: 'flex', alignItems: 'center' }}>
+          <button
+            type="button"
+            className="control-menu-asistencia"
+            aria-label={menuAbiertoMobile ? 'Cerrar menú' : 'Abrir menú'}
+            aria-expanded={menuAbiertoMobile}
+            aria-controls="menu-panel-asistencia"
+            onClick={() => setMenuAbiertoMobile(abierto => !abierto)}
+            style={{ backgroundColor: 'transparent', border: 'none', color: 'white', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', width: 44, height: 44 }}
+          >
             {menuAbiertoMobile ? <X size={26} /> : <Menu size={26} />}
           </button>
         </div>
       )}
 
-      <div style={{
+      <div id="menu-panel-asistencia" style={{
         width: isMobile ? '100%' : '280px',
         backgroundColor: '#0f172a',
         color: 'white',
         display: isMobile ? (menuAbiertoMobile ? 'flex' : 'none') : 'flex',
         flexDirection: 'column',
         position: isMobile ? 'fixed' : 'static',
-        top: '57px',
+        top: '67px',
         left: 0,
-        height: isMobile ? 'calc(100vh - 57px)' : 'auto',
+        height: isMobile ? 'calc(100dvh - 67px)' : 'auto',
         zIndex: 999
       }}>
         {!isMobile && (
@@ -333,28 +341,32 @@ function App() {
           </div>
         )}
 
-        <div style={{ padding: '20px', flex: 1, overflowY: 'auto' }}>
+        <nav aria-label="Módulos de Web Asistencia" style={{ padding: '20px', flex: 1, overflowY: 'auto' }}>
           {itemsMenu.map((item, idx) => {
             const Icon = item.icon
             const activo = vistaActual === item.id
             return (
-              <div
+              <button
                 key={item.id}
+                type="button"
+                className="control-menu-asistencia"
+                aria-current={activo ? 'page' : undefined}
                 onClick={() => { setVistaActual(item.id); setMenuAbiertoMobile(false); }}
                 style={{
                   display: 'flex', alignItems: 'center', gap: '10px', padding: '12px',
                   backgroundColor: activo ? '#a8401b' : 'transparent',
                   color: activo ? 'white' : '#cbd5e1',
+                  border: 0, textAlign: 'left', width: '100%', font: 'inherit',
                   borderRadius: '999px',
                   marginBottom: idx === itemsMenu.length - 1 ? 0 : '10px',
                   cursor: 'pointer',
                 }}
               >
                 <Icon size={20} /> <span style={{ fontWeight: '500' }}>{item.label}</span>
-              </div>
+              </button>
             )
           })}
-        </div>
+        </nav>
 
         <div style={{ padding: '20px', borderTop: '1px solid #1e293b' }}>
           <button onClick={toggleTema} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', padding: 10, backgroundColor: 'transparent', color: '#cbd5e1', border: '1px solid #334155', borderRadius: 8, cursor: 'pointer', fontWeight: 600, marginBottom: 10, fontSize: 13 }}>

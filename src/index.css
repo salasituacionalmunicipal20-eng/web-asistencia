@@ -109,3 +109,7 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.control-menu-asistencia:focus-visible {
+  outline: 2px solid #ffdf95;
+  outline-offset: 2px;
+}
