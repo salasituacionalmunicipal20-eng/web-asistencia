@@ -163,7 +163,7 @@ function App() {
   // Pantalla de carga mientras Supabase resuelve la sesión inicial
   if (cargandoSesion) {
     return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#0f172a', color: '#94a3b8', fontFamily: 'system-ui, sans-serif' }}>
+      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: t.bgSidebar, color: '#94a3b8', fontFamily: 'system-ui, sans-serif' }}>
         Cargando sesión...
       </div>
     )
@@ -175,7 +175,7 @@ function App() {
         <div style={{ backgroundColor: 'white', padding: isMobile ? '25px' : '40px', borderRadius: '16px', boxShadow: '0 10px 25px rgba(0,0,0,0.3)', width: '100%', maxWidth: '400px', boxSizing: 'border-box' }}>
 
           <div style={{ textAlign: 'center', marginBottom: '24px' }}>
-            <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, marginBottom: 14, padding: '12px 4px', borderBottom: '3px solid #ffcc00' }}>
+            <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, marginBottom: 14, padding: '12px 4px', borderBottom: '3px solid #e7d2b1' }}>
               <img src="logos/cristobal-rojas.png" alt="Cristobal Rojas" style={{ height: 56, objectFit: 'contain' }} />
               <img src="logos/yuhismar.png" alt="Yuhismar Hernandez" style={{ height: 32, objectFit: 'contain' }} />
               <img src="logos/psuv.png" alt="PSUV" style={{ height: 40, objectFit: 'contain' }} />
@@ -296,7 +296,7 @@ function App() {
     <div style={{ display: 'flex', flexDirection: isMobile ? 'column' : 'row', minHeight: '100vh', backgroundColor: t.bgApp, color: t.text, fontFamily: 'system-ui, -apple-system, sans-serif' }}>
 
       {isMobile && (
-        <div style={{ background: 'linear-gradient(180deg, #001a5c 0%, #0033a1 100%)', color: 'white', padding: '10px 16px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '3px solid #ffcc00', position: 'sticky', top: 0, zIndex: 1000 }}>
+        <div style={{ background: '#263d4b', color: 'white', padding: '10px 16px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '3px solid #e7d2b1', position: 'sticky', top: 0, zIndex: 1000 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', background: 'white', padding: '6px 10px', borderRadius: '8px' }}>
             <img src="logos/cristobal-rojas.png" alt="" style={{ height: 30, objectFit: 'contain' }} />
             <img src="logos/psuv.png" alt="" style={{ height: 24, objectFit: 'contain' }} />
@@ -328,14 +328,14 @@ function App() {
         zIndex: 999
       }}>
         {!isMobile && (
-          <div style={{ padding: '20px 16px', borderBottom: '3px solid #ffcc00', display: 'flex', flexDirection: 'column', gap: '12px', alignItems: 'center', textAlign: 'center', background: 'linear-gradient(180deg, #001a5c 0%, #0033a1 100%)' }}>
+          <div style={{ padding: '20px 16px', borderBottom: '3px solid #e7d2b1', display: 'flex', flexDirection: 'column', gap: '12px', alignItems: 'center', textAlign: 'center', background: '#263d4b' }}>
             <div style={{ background: 'white', padding: '10px 12px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', width: '100%' }}>
               <img src="logos/cristobal-rojas.png" alt="" style={{ height: 42, objectFit: 'contain' }} />
               <img src="logos/yuhismar.png" alt="" style={{ height: 24, objectFit: 'contain' }} />
               <img src="logos/psuv.png" alt="" style={{ height: 32, objectFit: 'contain' }} />
             </div>
             <div>
-              <h2 style={{ fontSize: '14px', margin: '0 0 4px 0', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: '800', color: '#ffcc00' }}>Cristóbal Rojas</h2>
+              <h2 style={{ fontSize: '14px', margin: '0 0 4px 0', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: '800', color: '#e7d2b1' }}>Cristóbal Rojas</h2>
               <p style={{ fontSize: '11px', margin: 0, color: '#cbd5e1', fontWeight: 600 }}>Sala Situacional · Control de Acceso</p>
             </div>
           </div>
@@ -354,7 +354,7 @@ function App() {
                 onClick={() => { setVistaActual(item.id); setMenuAbiertoMobile(false); }}
                 style={{
                   display: 'flex', alignItems: 'center', gap: '10px', padding: '12px',
-                  backgroundColor: activo ? '#a8401b' : 'transparent',
+                  backgroundColor: activo ? '#37635e' : 'transparent',
                   color: activo ? 'white' : '#cbd5e1',
                   border: 0, textAlign: 'left', width: '100%', font: 'inherit',
                   borderRadius: '999px',

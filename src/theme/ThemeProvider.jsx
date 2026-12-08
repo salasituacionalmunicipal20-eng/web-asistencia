@@ -9,21 +9,21 @@ const TemaCtx = createContext({ tema: 'claro', toggle: () => {}, t: temaClaro() 
 function temaClaro() {
   return {
     nombre: 'claro',
-    bgApp:       '#f8fafc',
+    bgApp:       '#f3f6f4',
     bgPanel:     '#ffffff',
-    bgSidebar:   '#0f172a',
-    bgInput:     '#f8fafc',
+    bgSidebar:   '#263d4b',
+    bgInput:     '#f3f6f4',
     bgInputAlt:  '#ffffff',
-    bgHover:     '#f1f5f9',
+    bgHover:     '#edf2ef',
     bgTableRow:  '#ffffff',
-    bgTableHead: '#f8fafc',
-    border:      '#e2e8f0',
-    borderSoft:  '#f1f5f9',
+    bgTableHead: '#f3f6f4',
+    border:      '#d7e1dd',
+    borderSoft:  '#edf2ef',
     text:        '#0f172a',
-    textSoft:    '#64748b',
+    textSoft:    '#4b616b',
     textMuted:   '#94a3b8',
-    primario:    '#0284c7',
-    primarioBg:  '#e0f2fe',
+    primario:    '#29645c',
+    primarioBg:  '#e1eee9',
     exito:       '#16a34a',
     exitoBg:     '#dcfce7',
     error:       '#dc2626',
@@ -38,21 +38,21 @@ function temaClaro() {
 function temaOscuro() {
   return {
     nombre: 'oscuro',
-    bgApp:       '#020617',
-    bgPanel:     '#0f172a',
-    bgSidebar:   '#020617',
+    bgApp:       '#151e26',
+    bgPanel:     '#1e2b35',
+    bgSidebar:   '#151e26',
     bgInput:     '#1e293b',
     bgInputAlt:  '#0f172a',
     bgHover:     '#1e293b',
     bgTableRow:  '#0f172a',
-    bgTableHead: '#0b1220',
+    bgTableHead: '#151e26',
     border:      '#1e293b',
     borderSoft:  '#1e293b',
-    text:        '#f1f5f9',
+    text:        '#edf2ef',
     textSoft:    '#94a3b8',
     textMuted:   '#64748b',
-    primario:    '#38bdf8',
-    primarioBg:  '#0c4a6e',
+    primario:    '#a4d2c2',
+    primarioBg:  '#223b38',
     exito:       '#4ade80',
     exitoBg:     '#14532d',
     error:       '#f87171',
@@ -77,7 +77,7 @@ export function ThemeProvider({ children }) {
   useEffect(() => {
     try { localStorage.setItem('tema_web_asistencia', tema) } catch { /* noop */ }
     document.documentElement.style.colorScheme = tema === 'oscuro' ? 'dark' : 'light'
-    document.body.style.backgroundColor = tema === 'oscuro' ? '#020617' : '#f8fafc'
+    document.body.style.backgroundColor = tema === 'oscuro' ? '#151e26' : '#f3f6f4'
   }, [tema])
 
   const valor = useMemo(() => ({
